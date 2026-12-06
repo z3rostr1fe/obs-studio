@@ -2323,8 +2323,8 @@ static bool amf_av1_update_data(amf_base *enc, int rc, int64_t bitrate, int64_t 
 			set_av1_property(enc, VBV_BUFFER_SIZE, (bitrate / framerate) * 1.1);
 		}
 	} else {
-		int64_t qp = cq_value * 5;
-		set_av1_property(enc, QVBR_QUALITY_LEVEL, qp / 5);
+		int64_t qp = cq_value * 4;
+		set_av1_property(enc, QVBR_QUALITY_LEVEL, qp / 4);
 		set_av1_property(enc, Q_INDEX_INTRA, qp);
 		set_av1_property(enc, Q_INDEX_INTER, qp);
 		set_av1_property(enc, Q_INDEX_INTER_B, qp);
